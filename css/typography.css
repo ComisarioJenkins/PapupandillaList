@@ -26,12 +26,39 @@ h1::after,
 h2,
 .type-h2,
 .type-headline-md {
-    font-family: "Lexend Deca", sans-serif;
+    font-family: "Comic Sans MS", "Comic Sans", cursive !important;
     font-size: 34.2857142857px;
     line-height: 40px;
     font-weight: 700;
     letter-spacing: -1px;
     -webkit-font-smoothing: subpixel-antialiased;
+
+    /* Efecto arcoíris animado */
+    background: linear-gradient(
+        90deg,
+        #ff0000,
+        #ff7f00,
+        #ffff00,
+        #00ff00,
+        #0000ff,
+        #4b0082,
+        #9400d3,
+        #ff0000
+    );
+    background-size: 200% auto;
+    color: transparent !important;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: arcoiris 3s linear infinite;
+}
+
+@keyframes arcoiris {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position: 200% center;
+    }
 }
 h2::before,
 .type-h2::before,
