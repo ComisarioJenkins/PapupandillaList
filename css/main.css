@@ -94,3 +94,14 @@ input[type="checkbox"] {
     cursor: pointer;
     margin: 0;
 }
+/* Pone toda la página en Comic Sans */
+*:not(header .logo *) {
+    font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+}
+
+/* Mantiene el logo "Papupandilla List" y su versión con la fuente original */
+header .logo,
+header .logo * {
+    font-family: "Lexend Deca", sans-serif !important;
+}
+
