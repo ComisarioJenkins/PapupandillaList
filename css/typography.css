@@ -254,3 +254,32 @@ p::after,
     margin-top: -0.4416666667em;
     display: table;
 }
+header .logo h2,
+header .logo .type-headline-md {
+    font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+    background: linear-gradient(
+        90deg,
+        #ff0000,
+        #ff7f00,
+        #ffff00,
+        #00ff00,
+        #0000ff,
+        #4b0082,
+        #9400d3,
+        #ff0000
+    ) !important;
+    background-size: 200% auto !important;
+    color: transparent !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    animation: arcoiris 3s linear infinite !important;
+}
+
+@keyframes arcoiris {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position: 200% center;
+    }
+}
