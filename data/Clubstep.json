@@ -1,0 +1,27 @@
+{
+    "id": 14,
+    "name": "Clubstep",
+    "author": "RobTop",
+    "creators": ["RobTop"],
+    "verifier": "RobTop",
+    "verification": "https://www.youtube.com/watch?v=V7WVPbEK0uo",
+    "percentToQualify": "100",
+    "password": "46290",
+    "records": [
+        {
+            "user": "CJenkinsPapu",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "ezewavv",
+            "percent": 100,
+            "hz": 75
+        },
+        {
+            "user": "ArgelGameplays",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}
