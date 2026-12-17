@@ -94,9 +94,10 @@ input[type="checkbox"] {
     cursor: pointer;
     margin: 0;
 }
-/* Pone toda la página en Comic Sans */
+
+/* Pone toda la página en Comic Sans (PC) o Comic Neue (Celulares) */
 *:not(header .logo *) {
-    font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+    font-family: "Comic Sans MS", "Comic Neue", "Comic Sans", cursive !important;
 }
 
 /* Mantiene el v1.0.0 con la fuente original */
@@ -104,9 +105,9 @@ header .logo * {
     font-family: "Lexend Deca", sans-serif !important;
 }
 
-/* Aplica Comic Sans, corrige el corte y activa el arcoíris animado solo en el título */
+/* Aplica Comic Sans / Comic Neue y el arcoíris animado solo en el título */
 header .logo > *:first-child {
-    font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+    font-family: "Comic Sans MS", "Comic Neue", "Comic Sans", cursive !important;
     line-height: 1.4 !important;
     padding-bottom: 4px !important;
     display: inline-block;
@@ -136,4 +137,3 @@ header .logo > *:first-child {
 main.page-list .level-container {
     grid-column: span 2;
 }
-
