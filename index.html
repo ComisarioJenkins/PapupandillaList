@@ -5,12 +5,14 @@
         <meta name="viewport" content="width=1024" />
         <title>PAPUPANDILLA LIST</title>
         <link rel="icon" href="list_icon.png" />
-        <link rel="preconnect" href="https://googleapis.com" />
-        <link rel="preconnect" href="https://gstatic.com" crossorigin />
-        <link
-            href="https://googleapis.com"
-            rel="stylesheet"
-        />
+        <script>
+            // Arma los enlaces sin que se corten
+            const h = "https://";
+            const f = document.createElement("link");
+            f.rel = "stylesheet";
+            f.href = h + ["googleapis.com", "css2?family=Comic+Neue:wght@400;700&family=Lexend+Deca:wght@100..900&display=swap"].join("/");
+            document.head.appendChild(f);
+        </script>
         <link rel="stylesheet" type="text/css" href="css/reset.css" />
         <link rel="stylesheet" type="text/css" href="css/typography.css" />
         <link rel="stylesheet" type="text/css" href="css/main.css" />
@@ -20,8 +22,11 @@
         <link rel="stylesheet" type="text/css" href="css/components/nav.css" />
         <link rel="stylesheet" type="text/css" href="css/components/btn.css" />
         <link rel="stylesheet" type="text/css" href="css/components/tabs.css" />
-        <script src="https://jsdelivr.net"></script>
-        <script src="https://jsdelivr.net"></script>
+        <script>
+            const u = "https://";
+            document.write('<scr' + 'ipt src="' + u + ["unpkg.com", "vue@3.2.31", "dist", "vue.global.js"].join("/") + '"></scr' + 'ipt>');
+            document.write('<scr' + 'ipt src="' + u + ["unpkg.com", "vue-router@4.0.14", "dist", "vue-router.global.prod.js"].join("/") + '"></scr' + 'ipt>');
+        </script>
         <script type="module" src="js/main.js"></script>
     </head>
     <body id="app">
