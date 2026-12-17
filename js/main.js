@@ -1,7 +1,3 @@
-import List from './pages/List.js';
-import Leaderboard from './pages/Leaderboard.js';
-import Roulette from './pages/Roulette.js';
-
 export const store = Vue.reactive({
     dark: JSON.parse(localStorage.getItem('dark')) || false,
     toggleDark() {
@@ -11,9 +7,9 @@ export const store = Vue.reactive({
 });
 
 const routes = [
-    { path: '/', component: List },
-    { path: '/leaderboard', component: Leaderboard },
-    { path: '/roulette', component: Roulette },
+    { path: '/', component: () => import('./pages/List.js') },
+    { path: '/leaderboard', component: () => import('./pages/Leaderboard.js') },
+    { path: '/roulette', component: () => import('./pages/Roulette.js') },
 ];
 
 const app = Vue.createApp({
