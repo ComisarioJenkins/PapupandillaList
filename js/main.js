@@ -1,5 +1,13 @@
+
 export const store = Vue.reactive({
-    dark: JSON.parse(localStorage.getItem('dark')) || false,
+    dark: (() => {
+        try {
+            return JSON.parse(localStorage.getItem('dark')) ?? false;
+        } catch {
+            return false;
+        }
+    })(),
+
     toggleDark() {
         this.dark = !this.dark;
         localStorage.setItem('dark', JSON.stringify(this.dark));
@@ -7,13 +15,26 @@ export const store = Vue.reactive({
 });
 
 const routes = [
-    { path: '/', component: () => import('./pages/List.js') },
-    { path: '/leaderboard', component: () => import('./pages/Leaderboard.js') },
-    { path: '/roulette', component: () => import('./pages/Roulette.js') },
+    {
+        path: '/',
+        component: () => import('./pages/List.js'),
+    },
+    {
+        path: '/leaderboard',
+        component: () => import('./pages/Leaderboard.js'),
+    },
+    {
+        path: '/roulette',
+        component: () => import('./pages/Roulette.js'),
+    },
 ];
 
 const app = Vue.createApp({
-    data: () => ({ store }),
+    data() {
+        return {
+            store,
+        };
+    },
 });
 
 const router = VueRouter.createRouter({
