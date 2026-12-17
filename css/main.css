@@ -99,11 +99,39 @@ input[type="checkbox"] {
     font-family: "Comic Sans MS", "Comic Sans", cursive !important;
 }
 
-/* Mantiene el logo "Papupandilla List" y su versión con la fuente original */
-header .logo,
+/* Mantiene el v1.0.0 con la fuente original */
 header .logo * {
     font-family: "Lexend Deca", sans-serif !important;
 }
+
+/* Aplica Comic Sans, corrige el corte y activa el arcoíris animado solo en el título */
+header .logo > *:first-child {
+    font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+    line-height: 1.4 !important;
+    padding-bottom: 4px !important;
+    display: inline-block;
+
+    background: linear-gradient(
+        90deg, 
+        #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3, #ff0000
+    );
+    background-size: 300% 100%;
+    
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent !important;
+    animation: arcoiris-fluido 4s linear infinite;
+}
+
+@keyframes arcoiris-fluido {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
 /* Expande el contenedor del nivel en la lista principal para ocupar el espacio derecho */
 main.page-list .level-container {
     grid-column: span 2;
