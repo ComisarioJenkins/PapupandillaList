@@ -104,4 +104,8 @@ header .logo,
 header .logo * {
     font-family: "Lexend Deca", sans-serif !important;
 }
+/* Expande el contenedor del nivel en la lista principal para ocupar el espacio derecho */
+main.page-list .level-container {
+    grid-column: span 2;
+}
 
