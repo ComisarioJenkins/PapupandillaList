@@ -106,30 +106,34 @@ header .logo * {
 }
 
 /* Aplica Comic Sans / Comic Neue y el arcoíris animado solo en el título */
+header .logo h2,
 header .logo > *:first-child {
     font-family: "Comic Sans MS", "Comic Neue", "Comic Sans", cursive !important;
     line-height: 1.4 !important;
     padding-bottom: 4px !important;
-    display: inline-block;
+    display: inline-block !important;
 
-    background: linear-gradient(
+    background-image: linear-gradient(
         90deg, 
-        #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3, #ff0000
-    );
-    background-size: 300% 100%;
+        #ff0000, #ff7f00, #ffff00, #00ff00, #00ffff, #0066ff, #9400d3, #ff0000
+    ) !important;
+    background-size: 200% auto !important;
+    background-repeat: repeat !important;
     
-    -webkit-background-clip: text;
-    background-clip: text;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
     color: transparent !important;
-    animation: arcoiris-fluido 4s linear infinite;
+    
+    animation: arcoiris-fluido 3s linear infinite !important;
 }
 
 @keyframes arcoiris-fluido {
     0% {
-        background-position: 0% 50%;
+        background-position: 0% center;
     }
     100% {
-        background-position: 100% 50%;
+        background-position: 200% center;
     }
 }
 
